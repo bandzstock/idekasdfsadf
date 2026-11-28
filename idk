@@ -149,7 +149,7 @@ local CONFIG = {
 
     PICKWEAPONS_ENABLED     = false,
     PICKWEAPONS_RATE        = 1,
-    PICKWEAPONS_LIST        = { "Assault Rifle", "Handgun", "Knife", "Medkit" },
+    PICKWEAPONS_LIST        = { "Assault Rifle", "Handgun", "Fists", "Grenade" },
 
     AUTO_HEALTH        = true,
     AUTO_AMMO          = true,
